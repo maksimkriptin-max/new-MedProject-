@@ -1,0 +1,187 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\csgray\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs22 \cf2 \CocoaLigature0 ```html\
+<!DOCTYPE html>\
+<html lang="ru">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>MedAnalyzer - \uc0\u1040 \u1085 \u1072 \u1083 \u1080 \u1079  \u1089 \u1086 \u1074 \u1084 \u1077 \u1089 \u1090 \u1080 \u1084 \u1086 \u1089 \u1090 \u1080  \u1087 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090 \u1086 \u1074  \u1080  \u1085 \u1072 \u1088 \u1086 \u1076 \u1085 \u1099 \u1093  \
+\uc0\u1084 \u1077 \u1090 \u1086 \u1076 \u1086 \u1074 </title>\
+    <link rel="stylesheet" href="css/styles.css">\
+    <link rel="stylesheet" \
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.minhref="https://cdnjs.cloudflare.com/ajax/libs/fon-awesome/6.0.0/css/all.min.css">\
+</head>\
+<body>\
+    <header>\
+        <div class="container">\
+            <h1><i class="fas fa-heartbeat"></i> MedAnalyzer</h1>\
+            <p>\uc0\u1040 \u1085 \u1072 \u1083 \u1080 \u1079  \u1089 \u1086 \u1074 \u1084 \u1077 \u1089 \u1090 \u1080 \u1084 \u1086 \u1089 \u1090 \u1080  \u1087 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090 \u1086 \u1074  \u1080  \u1085 \u1072 \u1088 \u1086 \u1076 \u1085 \u1099 \u1093  \u1084 \u1077 \u1090 \u1086 \u1076 \u1086 \u1074  \
+\uc0\u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1103 </p>\
+        </div>\
+    </header>\
+\
+    <main class="container">\
+        <section class="search-section">\
+            <h2>\uc0\u1055 \u1086 \u1080 \u1089 \u1082  \u1080 \u1085 \u1092 \u1086 \u1088 \u1084 \u1072 \u1094 \u1080 \u1080  \u1086  \u1079 \u1072 \u1073 \u1086 \u1083 \u1077 \u1074 \u1072 \u1085 \u1080 \u1103 \u1093 </h2>\
+            <div class="search-box">\
+                <input type="text" id="disease-search" \
+placeholder="\uc0\u1042 \u1074 \u1077 \u1076 \u1080 \u1090 \u1077  \u1085 \u1072 \u1079 \u1074 \u1072 \u1085 \u1080 \u1077  \u1079 \u1072 \u1073 \u1086 \u1083 \u1077 \u1074 \u1072 \u1085 \u1080 \u1103 ...">\
+                <button id="search-btn"><i class="fas fa-search"></i> \
+\uc0\u1053 \u1072 \u1081 \u1090 \u1080 </button>\
+            </div>\
+        </section>\
+\
+        <section class="results-section">\
+            <div class="tabs">\
+                <button class="tab-btn active" \
+data-tab="compatibility">\uc0\u1057 \u1086 \u1074 \u1084 \u1077 \u1089 \u1090 \u1080 \u1084 \u1086 \u1089 \u1090 \u1100  \u1087 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090 \u1086 \u1074 </button>\
+                <button class="tab-btn" data-tab="remedies">\uc0\u1053 \u1072 \u1088 \u1086 \u1076 \u1085 \u1099 \u1077  \
+\uc0\u1084 \u1077 \u1090 \u1086 \u1076 \u1099 </button>\
+                <button class="tab-btn" data-tab="doctors">\uc0\u1051 \u1091 \u1095 \u1096 \u1080 \u1077  \
+\uc0\u1074 \u1088 \u1072 \u1095 \u1080 </button>\
+                <button class="tab-btn" data-tab="healers">\uc0\u1062 \u1077 \u1083 \u1080 \u1090 \u1077 \u1083 \u1080  \u1080  \
+\uc0\u1079 \u1085 \u1072 \u1093 \u1072 \u1088 \u1080 </button>\
+            </div>\
+\
+            <div id="compatibility" class="tab-content active">\
+                <h3>\uc0\u1040 \u1085 \u1072 \u1083 \u1080 \u1079  \u1089 \u1086 \u1074 \u1084 \u1077 \u1089 \u1090 \u1080 \u1084 \u1086 \u1089 \u1090 \u1080  \u1087 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090 \u1086 \u1074 </h3>\
+                <div class="drug-inputs">\
+                    <div class="drug-input">\
+                        <label>\uc0\u1055 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090  1:</label>\
+                        <select id="drug1">\
+                            <option value="">\uc0\u1042 \u1099 \u1073 \u1077 \u1088 \u1080 \u1090 \u1077  \u1087 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090 </option>\
+                        </select>\
+                    </div>\
+                    <div class="drug-input">\
+                        <label>\uc0\u1055 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090  2:</label>\
+                        <select id="drug2">\
+                            <option value="">\uc0\u1042 \u1099 \u1073 \u1077 \u1088 \u1080 \u1090 \u1077  \u1087 \u1088 \u1077 \u1087 \u1072 \u1088 \u1072 \u1090 </option>\
+                        </select>\
+                    </div>\
+                    <button id="analyze-btn"><i class="fas \
+fa-sync-alt"></i> \uc0\u1055 \u1088 \u1086 \u1072 \u1085 \u1072 \u1083 \u1080 \u1079 \u1080 \u1088 \u1086 \u1074 \u1072 \u1090 \u1100 </button>\
+                </div>\
+                <div id="compatibility-result" class="result-box"></div>\
+            </div>\
+\
+            <div id="remedies" class="tab-content">\
+                <h3>\uc0\u1053 \u1072 \u1088 \u1086 \u1076 \u1085 \u1099 \u1077  \u1084 \u1077 \u1090 \u1086 \u1076 \u1099  \u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1103 </h3>\
+                <div class="remedies-list">\
+                    <div class="remedy-card">\
+                        <h4>\uc0\u1054 \u1090 \u1074 \u1072 \u1088  \u1080 \u1079  \u1090 \u1099 \u1089 \u1103 \u1095 \u1077 \u1083 \u1080 \u1089 \u1090 \u1085 \u1080 \u1082 \u1072 </h4>\
+                        <p>\uc0\u1069 \u1092 \u1092 \u1077 \u1082 \u1090 \u1080 \u1074 \u1077 \u1085  \u1087 \u1088 \u1080  \u1075 \u1072 \u1089 \u1090 \u1088 \u1080 \u1090 \u1077  \u1080  \u1103 \u1079 \u1074 \u1077 . \u1055 \u1088 \u1080 \u1085 \u1080 \u1084 \u1072 \u1090 \u1100  \u1087 \u1086  \
+100 \uc0\u1084 \u1083  \u1090 \u1088 \u1080  \u1088 \u1072 \u1079 \u1072  \u1074  \u1076 \u1077 \u1085 \u1100  \u1079 \u1072  30 \u1084 \u1080 \u1085 \u1091 \u1090  \u1076 \u1086  \u1077 \u1076 \u1099 .</p>\
+                        <span class="effectiveness">\uc0\u1069 \u1092 \u1092 \u1077 \u1082 \u1090 \u1080 \u1074 \u1085 \u1086 \u1089 \u1090 \u1100 : \
+85%</span>\
+                    </div>\
+                    <div class="remedy-card">\
+                        <h4>\uc0\u1052 \u1091 \u1084 \u1080 \u1105  \u1087 \u1088 \u1080  \u1073 \u1088 \u1086 \u1085 \u1093 \u1080 \u1090 \u1077 </h4>\
+                        <p>\uc0\u1056 \u1072 \u1089 \u1090 \u1074 \u1086 \u1088 \u1080 \u1090 \u1100  0.2 \u1075  \u1084 \u1091 \u1084 \u1080 \u1105  \u1074  100 \u1084 \u1083  \u1090 \u1077 \u1087 \u1083 \u1086 \u1075 \u1086  \u1084 \u1086 \u1083 \u1086 \u1082 \u1072 . \
+\uc0\u1055 \u1088 \u1080 \u1085 \u1080 \u1084 \u1072 \u1090 \u1100  \u1087 \u1086  1 \u1095 .\u1083 . \u1090 \u1088 \u1080  \u1088 \u1072 \u1079 \u1072  \u1074  \u1076 \u1077 \u1085 \u1100 .</p>\
+                        <span class="effectiveness">\uc0\u1069 \u1092 \u1092 \u1077 \u1082 \u1090 \u1080 \u1074 \u1085 \u1086 \u1089 \u1090 \u1100 : \
+92%</span>\
+                    </div>\
+                    <div class="remedy-card">\
+                        <h4>\uc0\u1055 \u1088 \u1086 \u1087 \u1086 \u1083 \u1080 \u1089  \u1087 \u1088 \u1080  \u1072 \u1085 \u1075 \u1080 \u1085 \u1077 </h4>\
+                        <p>\uc0\u1046 \u1077 \u1074 \u1072 \u1090 \u1100  3-5 \u1075  \u1087 \u1088 \u1086 \u1087 \u1086 \u1083 \u1080 \u1089 \u1072  3 \u1088 \u1072 \u1079 \u1072  \u1074  \u1076 \u1077 \u1085 \u1100 . \u1050 \u1091 \u1088 \u1089  \
+\uc0\u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1103  7 \u1076 \u1085 \u1077 \u1081 .</p>\
+                        <span class="effectiveness">\uc0\u1069 \u1092 \u1092 \u1077 \u1082 \u1090 \u1080 \u1074 \u1085 \u1086 \u1089 \u1090 \u1100 : \
+88%</span>\
+                    </div>\
+                </div>\
+            </div>\
+\
+            <div id="doctors" class="tab-content">\
+                <h3>\uc0\u1051 \u1091 \u1095 \u1096 \u1080 \u1077  \u1074 \u1088 \u1072 \u1095 \u1080  \u1084 \u1080 \u1088 \u1072 </h3>\
+                <div class="doctors-list">\
+                    <div class="doctor-card">\
+                        <div class="doctor-info">\
+                            <h4>\uc0\u1044 \u1088 . \u1040 \u1083 \u1077 \u1082 \u1089 \u1072 \u1085 \u1076 \u1088  \u1055 \u1077 \u1090 \u1088 \u1086 \u1074 </h4>\
+                            <p>\uc0\u1050 \u1072 \u1088 \u1076 \u1080 \u1086 \u1083 \u1086 \u1075 , \u1043 \u1077 \u1088 \u1084 \u1072 \u1085 \u1080 \u1103 </p>\
+                            <p>\uc0\u1057 \u1087 \u1077 \u1094 \u1080 \u1072 \u1083 \u1080 \u1079 \u1072 \u1094 \u1080 \u1103 : \u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1077  \u1089 \u1077 \u1088 \u1076 \u1077 \u1095 \u1085 \u1086 -\u1089 \u1086 \u1089 \u1091 \u1076 \u1080 \u1089 \u1090 \u1099 \u1093  \
+\uc0\u1079 \u1072 \u1073 \u1086 \u1083 \u1077 \u1074 \u1072 \u1085 \u1080 \u1081 </p>\
+                            <p>\uc0\u1054 \u1087 \u1099 \u1090 : 25 \u1083 \u1077 \u1090 </p>\
+                        </div>\
+                        <div class="doctor-rating">\
+                            <span class="rating">\uc0\u9733 \u9733 \u9733 \u9733 \u9733 </span>\
+                            <span>\uc0\u1056 \u1077 \u1081 \u1090 \u1080 \u1085 \u1075 : 4.9/5</span>\
+                        </div>\
+                    </div>\
+                    <div class="doctor-card">\
+                        <div class="doctor-info">\
+                            <h4>\uc0\u1044 \u1088 . \u1045 \u1083 \u1077 \u1085 \u1072  \u1057 \u1080 \u1076 \u1086 \u1088 \u1086 \u1074 \u1072 </h4>\
+                            <p>\uc0\u1053 \u1077 \u1074 \u1088 \u1086 \u1083 \u1086 \u1075 , \u1056 \u1086 \u1089 \u1089 \u1080 \u1103 </p>\
+                            <p>\uc0\u1057 \u1087 \u1077 \u1094 \u1080 \u1072 \u1083 \u1080 \u1079 \u1072 \u1094 \u1080 \u1103 : \u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1077  \u1079 \u1072 \u1073 \u1086 \u1083 \u1077 \u1074 \u1072 \u1085 \u1080 \u1081  \u1085 \u1077 \u1088 \u1074 \u1085 \u1086 \u1081  \
+\uc0\u1089 \u1080 \u1089 \u1090 \u1077 \u1084 \u1099 </p>\
+                            <p>\uc0\u1054 \u1087 \u1099 \u1090 : 20 \u1083 \u1077 \u1090 </p>\
+                        </div>\
+                        <div class="doctor-rating">\
+                            <span class="rating">\uc0\u9733 \u9733 \u9733 \u9733 \u9733 </span>\
+                            <span>\uc0\u1056 \u1077 \u1081 \u1090 \u1080 \u1085 \u1075 : 4.8/5</span>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+\
+            <div id="healers" class="tab-content">\
+                <h3>\uc0\u1048 \u1079 \u1074 \u1077 \u1089 \u1090 \u1085 \u1099 \u1077  \u1094 \u1077 \u1083 \u1080 \u1090 \u1077 \u1083 \u1080  \u1080  \u1079 \u1085 \u1072 \u1093 \u1072 \u1088 \u1080 </h3>\
+                <div class="healers-list">\
+                    <div class="healer-card">\
+                        <div class="healer-info">\
+                            <h4>\uc0\u1041 \u1072 \u1073 \u1082 \u1072  \u1040 \u1075 \u1072 \u1092 \u1100 \u1103 </h4>\
+                            <p>\uc0\u1057 \u1080 \u1073 \u1080 \u1088 \u1100 , \u1056 \u1086 \u1089 \u1089 \u1080 \u1103 </p>\
+                            <p>\uc0\u1057 \u1087 \u1077 \u1094 \u1080 \u1072 \u1083 \u1080 \u1079 \u1072 \u1094 \u1080 \u1103 : \u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1077  \u1089 \u1091 \u1089 \u1090 \u1072 \u1074 \u1086 \u1074  \u1080  \
+\uc0\u1087 \u1086 \u1079 \u1074 \u1086 \u1085 \u1086 \u1095 \u1085 \u1080 \u1082 \u1072 </p>\
+                            <p>\uc0\u1054 \u1087 \u1099 \u1090 : 50 \u1083 \u1077 \u1090 </p>\
+                        </div>\
+                        <div class="healer-rating">\
+                            <span class="rating">\uc0\u9733 \u9733 \u9733 \u9733 \u9733 </span>\
+                            <span>\uc0\u1056 \u1077 \u1081 \u1090 \u1080 \u1085 \u1075 : 4.7/5</span>\
+                        </div>\
+                    </div>\
+                    <div class="healer-card">\
+                        <div class="healer-info">\
+                            <h4>\uc0\u1052 \u1072 \u1089 \u1090 \u1077 \u1088  \u1051 \u1080 </h4>\
+                            <p>\uc0\u1050 \u1080 \u1090 \u1072 \u1081 , \u1087 \u1088 \u1086 \u1074 \u1080 \u1085 \u1094 \u1080 \u1103  \u1061 \u1091 \u1073 \u1101 \u1081 </p>\
+                            <p>\uc0\u1057 \u1087 \u1077 \u1094 \u1080 \u1072 \u1083 \u1080 \u1079 \u1072 \u1094 \u1080 \u1103 : \u1090 \u1088 \u1072 \u1076 \u1080 \u1094 \u1080 \u1086 \u1085 \u1085 \u1072 \u1103  \u1082 \u1080 \u1090 \u1072 \u1081 \u1089 \u1082 \u1072 \u1103  \
+\uc0\u1084 \u1077 \u1076 \u1080 \u1094 \u1080 \u1085 \u1072 </p>\
+                            <p>\uc0\u1054 \u1087 \u1099 \u1090 : 40 \u1083 \u1077 \u1090 </p>\
+                        </div>\
+                        <div class="healer-rating">\
+                            <span class="rating">\uc0\u9733 \u9733 \u9733 \u9733 \u9733 </span>\
+                            <span>\uc0\u1056 \u1077 \u1081 \u1090 \u1080 \u1085 \u1075 : 4.9/5</span>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </section>\
+\
+        <section class="disease-info">\
+            <h2>\uc0\u1048 \u1085 \u1092 \u1086 \u1088 \u1084 \u1072 \u1094 \u1080 \u1103  \u1086  \u1079 \u1072 \u1073 \u1086 \u1083 \u1077 \u1074 \u1072 \u1085 \u1080 \u1103 \u1093 </h2>\
+            <div id="disease-results" class="disease-results">\
+                <p>\uc0\u1042 \u1074 \u1077 \u1076 \u1080 \u1090 \u1077  \u1085 \u1072 \u1079 \u1074 \u1072 \u1085 \u1080 \u1077  \u1079 \u1072 \u1073 \u1086 \u1083 \u1077 \u1074 \u1072 \u1085 \u1080 \u1103  \u1074  \u1087 \u1086 \u1083 \u1077  \u1087 \u1086 \u1080 \u1089 \u1082 \u1072  \u1074 \u1099 \u1096 \u1077 , \u1095 \u1090 \u1086 \u1073 \u1099  \
+\uc0\u1087 \u1086 \u1083 \u1091 \u1095 \u1080 \u1090 \u1100  \u1080 \u1085 \u1092 \u1086 \u1088 \u1084 \u1072 \u1094 \u1080 \u1102  \u1086  \u1084 \u1077 \u1090 \u1086 \u1076 \u1072 \u1093  \u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1103 .</p>\
+            </div>\
+        </section>\
+    </main>\
+\
+    <footer>\
+        <div class="container">\
+            <p>&copy; 2023 MedAnalyzer. \uc0\u1042 \u1089 \u1077  \u1087 \u1088 \u1072 \u1074 \u1072  \u1079 \u1072 \u1097 \u1080 \u1097 \u1077 \u1085 \u1099 .</p>\
+            <p>\uc0\u1042 \u1085 \u1080 \u1084 \u1072 \u1085 \u1080 \u1077 : \u1044 \u1072 \u1085 \u1085 \u1086 \u1077  \u1087 \u1088 \u1080 \u1083 \u1086 \u1078 \u1077 \u1085 \u1080 \u1077  \u1085 \u1077  \u1079 \u1072 \u1084 \u1077 \u1085 \u1103 \u1077 \u1090  \u1082 \u1086 \u1085 \u1089 \u1091 \u1083 \u1100 \u1090 \u1072 \u1094 \u1080 \u1102  \u1074 \u1088 \u1072 \u1095 \u1072 . \
+\uc0\u1055 \u1077 \u1088 \u1077 \u1076  \u1087 \u1088 \u1080 \u1084 \u1077 \u1085 \u1077 \u1085 \u1080 \u1077 \u1084  \u1083 \u1102 \u1073 \u1099 \u1093  \u1084 \u1077 \u1090 \u1086 \u1076 \u1086 \u1074  \u1083 \u1077 \u1095 \u1077 \u1085 \u1080 \u1103  \u1087 \u1088 \u1086 \u1082 \u1086 \u1085 \u1089 \u1091 \u1083 \u1100 \u1090 \u1080 \u1088 \u1091 \u1081 \u1090 \u1077 \u1089 \u1100  \u1089 \u1086  \
+\uc0\u1089 \u1087 \u1077 \u1094 \u1080 \u1072 \u1083 \u1080 \u1089 \u1090 \u1086 \u1084 .</p>\
+        </div>\
+    </footer>\
+\
+    <script src="js/data.js"></script>\
+    <script src="js/app.js"></script>\
+</body>\
+</html>\
+```}
